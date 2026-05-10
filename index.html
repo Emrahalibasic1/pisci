@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="bs">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Poznati pisci i književnici</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HERO -->
+
+  <header>
+
+    <div class="hero-content">
+
+      <h1>Poznati pisci i književnici</h1>
+
+      <p>
+        Otkrij svijet književnosti, velikih autora,
+        inspirativnih romana i bezvremenskih djela.
+      </p>
+
+      <a href="#writers" class="hero-btn">
+        Istraži književnike
+      </a>
+
+    </div>
+
+  </header>
+
+  <!-- NAVBAR -->
+
+  <nav>
+
+    <ul>
+
+      <li><a href="#writers">Književnici</a></li>
+      <li><a href="#quote">Citati</a></li>
+      <li><a href="#stats">Zanimljivosti</a></li>
+      <li><a href="#footer">Kontakt</a></li>
+
+    </ul>
+
+  </nav>
+
+  <!-- WRITERS -->
+
+  <section id="writers">
+
+    <div class="section-title">
+
+      <h2>Velika imena književnosti</h2>
+
+      <p>
+        Neki od najpoznatijih pisaca svijeta čija su djela
+        ostavila veliki trag u istoriji književnosti.
+      </p>
+
+    </div>
+
+    <div class="cards">
+
+      <!-- CARD 1 -->
+
+      <div class="card">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/S._Kragujevic%2C_Ivo_Andric%2C_1961.jpg">
+
+        <div class="card-content">
+
+          <h3>Ivo Andrić</h3>
+
+          <p>
+            Nobelovac i jedan od najvažnijih književnika Balkana.
+            Njegova djela prikazuju istoriju, kulturu i život ljudi
+            na ovim prostorima.
+          </p>
+
+          <button onclick="showInfo('Ivo Andrić je dobio Nobelovu nagradu za književnost 1961. godine.')">
+            Saznaj više
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="card">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Shakespeare.jpg">
+
+        <div class="card-content">
+
+          <h3>William Shakespeare</h3>
+
+          <p>
+            Najpoznatiji engleski dramaturg i pjesnik.
+            Autor bezvremenskih djela poput Hamleta,
+            Romea i Julije i Macbetha.
+          </p>
+
+          <button onclick="showInfo('Shakespeare se smatra najvećim piscem engleskog jezika.')">
+            Saznaj više
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 3 -->
+
+      <div class="card">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Dostoevskij_1872.jpg/250px-Dostoevskij_1872.jpg">
+
+        <div class="card-content">
+
+          <h3>Fjodor Dostojevski</h3>
+
+          <p>
+            Ruski pisac poznat po dubokim psihološkim romanima
+            koji istražuju ljudsku prirodu, moral i emocije.
+          </p>
+
+          <button onclick="showInfo('Roman Zločin i kazna jedno je od najpoznatijih djela svjetske književnosti.')">
+            Saznaj više
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- QUOTE -->
+
+  <section class="quote-section" id="quote">
+
+    <div class="quote-box" id="quoteText">
+      “Knjiga je san koji držite u rukama.”
+    </div>
+
+  </section>
+
+  <!-- STATS -->
+
+  <section id="stats">
+
+    <div class="section-title">
+
+      <h2>Zanimljivosti</h2>
+
+      <p>
+        Književnost je oblikovala kulturu i obrazovanje kroz vijekove.
+      </p>
+
+    </div>
+
+    <div class="stats">
+
+      <div class="stat">
+        <h3>100M+</h3>
+        <p>Prodanih knjiga širom svijeta</p>
+      </div>
+
+      <div class="stat">
+        <h3>500+</h3>
+        <p>Godina književne istorije</p>
+      </div>
+
+      <div class="stat">
+        <h3>1000+</h3>
+        <p>Poznatih književnih djela</p>
+      </div>
+
+      <div class="stat">
+        <h3>24/7</h3>
+        <p>Inspiracija za čitaoce</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer id="footer">
+
+    <p>
+      © 2026 Poznati pisci i književnici
+    </p>
+
+  </footer>
+
+  <!-- POPUP -->
+
+  <div class="popup-overlay" id="popup">
+
+    <div class="popup-box">
+
+      <span class="close-btn" onclick="closePopup()">&times;</span>
+
+      <h2>Informacije</h2>
+
+      <p id="popupText"></p>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+ 
+
+</body>
+
+</html>
